@@ -1,38 +1,5 @@
 {
-  "shows": {
-    "PCAN|49828|20261217|Tickets": {
-      "venue": "PVR: VR Chennai, Anna Nagar",
-      "time": "01:00 PM",
-      "date": "20261217",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "1"
-    },
-    "PCAN|49829|20261217|Tickets": {
-      "venue": "PVR: VR Chennai, Anna Nagar",
-      "time": "04:25 PM",
-      "date": "20261217",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "0"
-    },
-    "PCAN|49830|20261217|Tickets": {
-      "venue": "PVR: VR Chennai, Anna Nagar",
-      "time": "07:50 PM",
-      "date": "20261217",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "2"
-    },
-    "PCAN|49831|20261217|Tickets": {
-      "venue": "PVR: VR Chennai, Anna Nagar",
-      "time": "11:15 PM",
-      "date": "20261217",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "1"
-    }
-  },
+  "shows": {},
   "dates": {
     "20261217": "AVAILABLE",
     "20261218": "AVAILABLE",
